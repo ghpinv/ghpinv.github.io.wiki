@@ -1,4 +1,4 @@
-# Getting started
+# Information
 There is one thing you need whenever you are using all the game files and homepages.
 _**And that is...**_
 ## The Game Selector
