@@ -12,5 +12,17 @@ The Game Selector **requries** all of these items,
 _I'll add more explanation here later_
 ## User accounts
 The concurrent users added under u/
-[This is an account (for pinv)](https://pinvgq.github.io/u/pinv) **This user has badges!**: **Owner**, **Admin**, **VIP**
-_I'll add more explanation here later_
+
+***
+
+[Pinv](https://pinvgq.github.io/u/pinv) This user has badges: **Owner**, **Admin**, **VIP**. _This user has a pfp_
+
+[redmonkey](https://pinvgq.github.io/u/redmonkey) This user has badges: **VIP**. _This user does not have a pfp_
+
+_We cannot show other users as it may evade their privacy._
+
+## Badges
+We already debunked this on [our badges page](https://pinvgq.github.io/badges)
+
+## More Sections coming soon!
+We are currently working on a lot of things for this **Github Page**, but for now. [you may go to the game selector on the website](https://pinvgq.github.io/gs)
