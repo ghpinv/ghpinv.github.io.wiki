@@ -10,6 +10,7 @@ The Game Selector **requries** all of these items,
 * An info badge if anything is broken.
 * Button Credit _to the users profile on the website_ if you add a comment to the game from a person.
 _I'll add more explanation here later_
-## User account.
-[This is an account (for pinv)](https://pinvgq.github.io/u/pinv) 
+## User accounts
+The concurrent users added under u/
+[This is an account (for pinv)](https://pinvgq.github.io/u/pinv) **This user has badges!**: **Owner**, **Admin**, **VIP**
 _I'll add more explanation here later_
